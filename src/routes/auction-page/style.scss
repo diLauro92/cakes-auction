@@ -1,0 +1,95 @@
+.auction-page {
+  @include container;
+  padding-top: 32px;
+  padding-bottom: 64px;
+}
+
+.auction-page__title-block {
+  margin-top: 31px;
+}
+
+.auction-page__title {
+  font-family: $font-family-display;
+  font-size: 48px;
+  line-height: 1;
+  font-weight: 400;
+  color: $text-primary;
+
+  @include desktop {
+    font-size: 40px;
+  }
+
+  @include tablet {
+    font-size: 32px;
+  }
+}
+
+.auction-page__description {
+  max-width: 640px;
+  margin-top: 25px;
+  font-size: 16px;
+  line-height: 1.42;
+  color: $text-primary;
+  opacity: 0.9;
+
+  @include tablet {
+    font-size: 14px;
+  }
+}
+
+.auction-page__body {
+  margin-top: 55px;
+}
+
+.auction-page__header {
+  @include flex-between;
+  align-items: flex-start;
+
+  @include mobile {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+}
+
+.auction-page__create-btn {
+  width: 287px;
+
+  @include laptop {
+    width: 224px;
+  }
+
+  @include desktop {
+    width: 176px;
+  }
+
+  @include mobile {
+    width: 100%;
+    margin-bottom: 28px;
+  }
+}
+
+.auction-page__grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 17px;
+
+  @include desktop {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  @media (max-width: 667px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (max-width: 390px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.auction-page__state {
+  margin-top: 64px;
+  text-align: center;
+  font-size: 18px;
+  color: $text-muted;
+}

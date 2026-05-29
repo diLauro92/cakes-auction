@@ -1,0 +1,17 @@
+.footer-block {
+  margin-top: auto;
+  border-top: 1px solid $border-color;
+  background-color: $text-primary;
+}
+
+.footer-block__inner {
+  @include container;
+  display: flex;
+  align-items: center;
+  height: 80px;
+}
+
+.footer-block__text {
+  color: $bg-elevated;
+  font-size: 14px;
+}

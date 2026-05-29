@@ -1,0 +1,61 @@
+.app-modal {
+  position: fixed;
+  inset: 0;
+  z-index: $z-modal;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(42, 33, 37, 0.55);
+  overflow-y: auto;
+}
+
+.app-modal__window {
+  position: relative;
+  width: 100%;
+  max-width: 990px;
+  margin: auto;
+  padding: 80px;
+  background: $bg-body;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-lg;
+
+  @include mobile {
+    padding: 24px;
+  }
+}
+
+.app-modal__close {
+  @include button-reset;
+  @include flex-center;
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 36px;
+  height: 36px;
+  color: $text-muted;
+  border-radius: 50%;
+  transition:
+    color $transition,
+    background $transition;
+}
+
+.app-modal__close:hover {
+  color: $text-primary;
+  background: $bg-surface-alt;
+}
+
+.app-modal__close svg {
+  width: 20px;
+  height: 20px;
+}
+
+.app-modal-enter-active,
+.app-modal-leave-active {
+  transition: opacity $transition;
+}
+
+.app-modal-enter-from,
+.app-modal-leave-to {
+  opacity: 0;
+}

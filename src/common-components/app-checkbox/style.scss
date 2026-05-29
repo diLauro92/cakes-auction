@@ -1,0 +1,42 @@
+.app-checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.app-checkbox__native {
+  position: absolute;
+  width: 0;
+  height: 0;
+  opacity: 0;
+}
+
+.app-checkbox__box {
+  @include flex-center;
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  color: #fff;
+  background: $form-bg;
+  border: 1px solid $border-color;
+  border-radius: 6px;
+  transition:
+    background $transition,
+    border-color $transition;
+}
+
+.app-checkbox__box--checked {
+  background: $primary;
+  border-color: $primary;
+}
+
+.app-checkbox__icon {
+  width: 14px;
+  height: 14px;
+}
+
+.app-checkbox__label {
+  font-size: 15px;
+  color: $text-primary;
+}

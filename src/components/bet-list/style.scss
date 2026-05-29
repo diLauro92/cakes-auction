@@ -1,0 +1,48 @@
+.bet-list {
+  width: 100%;
+}
+
+.bet-list__items {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.bet-list__item {
+  padding: 18px 24px;
+  background: $bg-surface-alt;
+  border-radius: $radius-md;
+}
+
+.bet-list__row {
+  @include flex-between;
+}
+
+.bet-list__person {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.bet-list__avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.bet-list__name {
+  font-size: 15px;
+  color: $text-secondary;
+}
+
+.bet-list__time {
+  font-size: 14px;
+  color: $text-muted;
+}
+
+.bet-list__amount {
+  margin-top: 8px;
+  font-size: 18px;
+  color: $text-primary;
+}

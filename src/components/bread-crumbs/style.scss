@@ -1,0 +1,28 @@
+.bread-crumbs {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.bread-crumbs__item {
+  font-size: 16px;
+  line-height: 1.16;
+
+  &:not(:first-child)::before {
+    content: '/';
+    margin: 0 8px;
+    color: $text-primary;
+  }
+}
+
+.bread-crumbs__link {
+  color: $text-secondary;
+  transition: color $transition;
+
+  &:hover {
+    color: $primary;
+  }
+}
+
+.bread-crumbs__current {
+  color: $text-primary;
+}

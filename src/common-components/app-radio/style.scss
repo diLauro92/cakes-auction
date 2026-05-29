@@ -1,0 +1,40 @@
+.app-radio {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.app-radio__native {
+  position: absolute;
+  width: 0;
+  height: 0;
+  opacity: 0;
+}
+
+.app-radio__circle {
+  @include flex-center;
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  background: $bg-body;
+  border: 2px solid $border-color;
+  border-radius: 50%;
+  transition: border-color $transition;
+}
+
+.app-radio__circle--checked {
+  border-color: $primary;
+}
+
+.app-radio__dot {
+  width: 10px;
+  height: 10px;
+  background: $primary;
+  border-radius: 50%;
+}
+
+.app-radio__label {
+  font-size: 15px;
+  color: $text-primary;
+}

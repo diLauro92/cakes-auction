@@ -1,0 +1,46 @@
+.cake-page {
+  @include container;
+  padding-top: 32px;
+  padding-bottom: 64px;
+}
+
+.cake-page__content {
+  display: flex;
+  gap: 32px;
+  margin-top: 24px;
+
+  @include tablet {
+    flex-direction: column;
+  }
+}
+
+.cake-page__images {
+  flex: 0 0 300px;
+  min-width: 0;
+
+  @include tablet {
+    flex: 1 1 auto;
+  }
+}
+
+.cake-page__info {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.cake-page__bets {
+  margin-top: 48px;
+}
+
+.cake-page__state {
+  margin-top: 64px;
+  text-align: center;
+  font-size: 18px;
+  color: $text-muted;
+}
+
+.cake-page__back {
+  display: inline-block;
+  margin-top: 12px;
+  color: $primary;
+}

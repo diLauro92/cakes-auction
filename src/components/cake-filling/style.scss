@@ -1,0 +1,22 @@
+.cake-filling {
+  display: flex;
+  align-items: center;
+}
+
+.cake-filling__img {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.cake-filling__text {
+  margin-left: 11px;
+  font-size: 15px;
+  color: $text-primary;
+
+  @include laptop {
+    font-size: 13px;
+  }
+}

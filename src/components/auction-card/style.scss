@@ -1,0 +1,99 @@
+.auction-card {
+  width: 100%;
+  transition: box-shadow $transition-slow;
+}
+
+.auction-card:hover {
+  box-shadow: 0 14px 14px rgba(0, 0, 0, 0.12);
+}
+
+.auction-card__img-link {
+  display: block;
+}
+
+.auction-card__img {
+  width: 100%;
+  height: 168px;
+  object-fit: cover;
+
+  @include mobile {
+    height: 128px;
+  }
+}
+
+.auction-card__info {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  margin-top: -16px;
+  padding: 22px;
+  background: $bg-surface-alt;
+  border-radius: $radius-lg;
+
+  @include mobile {
+    padding: 14px;
+  }
+}
+
+.auction-card__title {
+  min-height: 58px;
+  font-family: $font-family-display;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: $text-primary;
+
+  @include mobile {
+    padding: 16px 0 8px;
+    min-height: auto;
+  }
+
+  @include laptop {
+    font-size: 20px;
+  }
+}
+
+.auction-card__status {
+  margin-top: 12px;
+}
+
+.auction-card__filling {
+  margin-top: 14px;
+}
+
+.auction-card__row {
+  margin-top: 14px;
+}
+
+.auction-card__bet-label {
+  margin-top: 24px;
+  font-size: 15px;
+  color: $text-primary;
+}
+
+.auction-card__bet {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6px;
+}
+
+.auction-card__bet-amount {
+  font-size: 32px;
+  color: $text-primary;
+
+  @include laptop {
+    font-size: 24px;
+  }
+}
+
+.auction-card__bet-step {
+  max-width: 110px;
+  font-size: 13px;
+  color: $text-primary;
+  opacity: 0.9;
+}
+
+.auction-card__btn {
+  margin-top: 22px;
+}

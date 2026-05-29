@@ -1,0 +1,129 @@
+.create-auction-form__title {
+  font-family: $font-family-display;
+  font-size: 48px;
+  font-weight: 400;
+  color: $text-primary;
+  text-align: center;
+
+  @include mobile {
+    font-size: 32px;
+    text-align: left;
+  }
+}
+
+.create-auction-form__city {
+  margin-top: 24px;
+}
+
+.create-auction-form__body {
+  display: flex;
+  gap: 24px;
+  margin-top: 20px;
+
+  @include tablet {
+    flex-direction: column;
+  }
+}
+
+.create-auction-form__photos {
+  flex: 0 0 240px;
+
+  @include tablet {
+    flex: 1 1 auto;
+  }
+}
+
+.create-auction-form__photo-preview {
+  @include flex-center;
+  height: 220px;
+  color: $text-muted;
+  background: $bg-surface-alt;
+  border-radius: $radius-md;
+}
+
+.create-auction-form__photo-preview svg {
+  width: 64px;
+  height: 64px;
+}
+
+.create-auction-form__photo-thumbs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.create-auction-form__photo-thumb {
+  aspect-ratio: 1;
+  background: $bg-surface-alt;
+  border-radius: $radius-sm;
+}
+
+.create-auction-form__upload {
+  width: 100%;
+  margin-top: 12px;
+}
+
+.create-auction-form__fields {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.create-auction-form__row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+
+  @include mobile {
+    grid-template-columns: 1fr;
+  }
+}
+
+.create-auction-form__filling {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.create-auction-form__radios {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.create-auction-form__address,
+.create-auction-form__delivery,
+.create-auction-form__delivery-price,
+.create-auction-form__description {
+  margin-top: 16px;
+}
+
+.create-auction-form__footer {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+  gap: 18px;
+  margin-top: 24px;
+
+  @include mobile {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+.create-auction-form__submit {
+  width: 100%;
+}
+
+.create-auction-form__policy {
+  font-size: 13px;
+  color: $text-muted;
+}
+
+.create-auction-form__policy a {
+  color: $primary;
+  text-decoration: underline;
+}

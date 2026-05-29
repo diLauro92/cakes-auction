@@ -1,0 +1,99 @@
+.cake-auction-block {
+  display: flex;
+  gap: 24px;
+
+  @include tablet {
+    flex-direction: column;
+  }
+}
+
+.cake-auction-block__form {
+  flex: 0 0 320px;
+  padding: 32px;
+  background: $bg-surface-alt;
+  border-radius: $radius-lg;
+
+  @include tablet {
+    flex: 1 1 auto;
+  }
+}
+
+.cake-auction-block__history {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 32px;
+  background: $bg-surface-alt;
+  border-radius: $radius-lg;
+}
+
+.cake-auction-block__history-head {
+  @include flex-between;
+  margin-bottom: 24px;
+}
+
+.cake-auction-block__title {
+  font-family: $font-family-display;
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 1.1;
+  color: $text-primary;
+
+  @include tablet {
+    font-size: 26px;
+  }
+}
+
+.cake-auction-block__label {
+  margin-top: 24px;
+  font-size: 15px;
+  color: $text-secondary;
+}
+
+.cake-auction-block__counter {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  margin-top: 10px;
+  border-radius: $radius-pill;
+  overflow: hidden;
+}
+
+.cake-auction-block__counter-btn {
+  @include button-reset;
+  width: 48px;
+  height: 44px;
+  font-size: 22px;
+  color: $text-primary;
+  background: $border-color;
+  transition: filter $transition;
+}
+
+.cake-auction-block__counter-btn:hover {
+  filter: brightness(0.95);
+}
+
+.cake-auction-block__counter-btn:disabled {
+  color: $text-muted;
+  cursor: default;
+}
+
+.cake-auction-block__counter-value {
+  @include flex-center;
+  width: 72px;
+  height: 44px;
+  font-size: 16px;
+  color: $text-primary;
+  background: $form-bg;
+}
+
+.cake-auction-block__your-bet {
+  margin-top: 8px;
+  font-family: $font-family-display;
+  font-size: 36px;
+  color: $text-primary;
+}
+
+.cake-auction-block__submit {
+  width: 100%;
+  margin-top: 22px;
+}

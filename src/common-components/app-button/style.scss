@@ -1,0 +1,32 @@
+.app-button {
+  @include flex-center;
+  @include button-reset;
+  height: 48px;
+  padding: 0 28px;
+  background: $primary;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+  border-radius: 6px;
+  box-shadow: 0 14px 14px rgba(251, 95, 90, 0.12);
+  transition:
+    box-shadow $transition,
+    filter $transition;
+}
+
+.app-button:hover {
+  box-shadow: 0 14px 14px rgba(251, 95, 90, 0.25);
+  filter: contrast(1.2);
+  color: #fff;
+}
+
+.app-button--disabled {
+  background: $form-bg;
+  color: $form-color;
+  box-shadow: none;
+  cursor: default;
+  pointer-events: none;
+}

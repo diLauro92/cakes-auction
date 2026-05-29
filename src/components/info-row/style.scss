@@ -1,0 +1,26 @@
+.info-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+}
+
+.info-row__icon {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  color: $primary;
+}
+
+.info-row__icon--muted {
+  color: $text-muted;
+}
+
+.info-row__text {
+  font-size: 15px;
+  color: $text-primary;
+
+  @include laptop {
+    font-size: 13px;
+  }
+}
